@@ -64,8 +64,11 @@ I've built PIX payment flows, worked on banking partner API integrations and enj
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=leiaoliver&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=leiaoliver&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=leiaoliver&theme=tokyonight" alt="GitHub Stats"/>
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=leiaoliver&theme=tokyonight" alt="Top Languages"/>
+</p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=leiaoliver&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <br>
