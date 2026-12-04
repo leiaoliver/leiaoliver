@@ -6,19 +6,20 @@
 </h2>
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=BB9AF7&vCenter=true&width=560&lines=Full+Stack+Developer+%F0%9F%92%BB;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript;Building+for+web%2C+mobile+%26+AI+%F0%9F%A4%96;Keep+it+simple+%E2%9C%A8;Coding+since+2018+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=BB9AF7&vCenter=true&width=560&lines=Full+Stack+Developer+%F0%9F%92%BB;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript;Fintech+%C2%B7+PIX+%C2%B7+Banking+as+a+Service+%F0%9F%92%B3;AI+%26+automation+with+n8n+%F0%9F%A4%96;Keep+it+simple+%E2%9C%A8" alt="Typing SVG" />
 </p>
 
-Full Stack Developer with nearly 5 years of experience building web and mobile products with **React, Next.js, React Native, Node.js and TypeScript**.
+Full Stack Developer with nearly 5 years of experience building web and mobile products, with a strong background in the financial sector: Banking as a Service, white-label fintech platforms and projects for international clients.
 
-I've worked in very different contexts: banking (Banking as a Service), fintech (a white-label financial platform) and, today, projects for international clients, where I also apply AI to report analysis and process automation.
+I work across the stack with **React, Next.js, React Native, Node.js and TypeScript**, from well-structured interfaces to API integrations, AI-powered features and workflow automation with n8n.
 
-I enjoy working across the stack, from well-structured, responsive interfaces to APIs and data, and seeing what I build make a real difference for the people who use it.
+I've built PIX payment flows, worked on banking partner API integrations and enjoy seeing what I build make a real difference for the people who use it.
 
 ### ✨ A little about me
 
+- 💳 Experience in fintech & banking: PIX, BaaS and banking partner integrations
 - 💼 Mid-level Full Stack Developer working with international clients
-- 🤖 Applying AI to real product features and process automation
+- 🤖 Building AI-powered features and process automation with n8n
 - 🌱 Started coding in a technical high school course in 2018 and never stopped
 - 🎓 Technologist Degree in Systems Analysis and Development (FIAP) · Technical Course in Computer Science (ETEC)
 - 🧭 My motto: *keep it simple*
@@ -36,8 +37,6 @@ I enjoy working across the stack, from well-structured, responsive interfaces to
 ![JavaScript](https://img.shields.io/badge/JavaScript-05122A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/React-05122A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-05122A?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-05122A?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Angular](https://img.shields.io/badge/Angular-05122A?style=for-the-badge&logo=angular&logoColor=DD0031)
 ![Ant Design](https://img.shields.io/badge/Ant%20Design-05122A?style=for-the-badge&logo=antdesign&logoColor=0170FE)
 ![HTML](https://img.shields.io/badge/HTML-05122A?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS](https://img.shields.io/badge/CSS-05122A?style=for-the-badge&logo=css&logoColor=1572B6)
@@ -47,18 +46,14 @@ I enjoy working across the stack, from well-structured, responsive interfaces to
 ![React Native](https://img.shields.io/badge/React%20Native-05122A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-05122A?style=for-the-badge&logo=expo&logoColor=white)
 
-**Backend & Data**
+**Backend & Automation**
 <br>
 ![Node.js](https://img.shields.io/badge/Node.js-05122A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![GraphQL](https://img.shields.io/badge/GraphQL-05122A?style=for-the-badge&logo=graphql&logoColor=E10098)
-![Apollo](https://img.shields.io/badge/Apollo-05122A?style=for-the-badge&logo=apollographql&logoColor=white)
-![Hasura](https://img.shields.io/badge/Hasura-05122A?style=for-the-badge&logo=hasura&logoColor=1EB4D4)
-![Supabase](https://img.shields.io/badge/Supabase-05122A?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-05122A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-05122A?style=for-the-badge&logo=rabbitmq&logoColor=FF6600)
+![n8n](https://img.shields.io/badge/n8n-05122A?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 
-**Tools**
+**Testing & Tools**
 <br>
+![Jest](https://img.shields.io/badge/Jest-05122A?style=for-the-badge&logo=jest&logoColor=C21325)
 ![Git](https://img.shields.io/badge/Git-05122A?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-05122A?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-05122A?style=for-the-badge&logo=postman&logoColor=FF6C37)
@@ -78,7 +73,7 @@ I enjoy working across the stack, from well-structured, responsive interfaces to
 ## 📫 Let's connect
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/l%C3%A9ia-oliveira/" target="_blank">
+  <a href="https://www.linkedin.com/in/leiaoliveiradev/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-05122A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
   </a>
   <a href="https://portfolio-ebon-omega-6ncuazwu9p.vercel.app" target="_blank">
